@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMEN & CO. | Modern Lifestyle & Essentials</title>
+  <meta name="description" content="Discover thoughtfully designed tech, minimalist home essentials, and timeless lifestyle goods.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-content">
+      <span>✨ Free worldwide shipping on orders over $80 | Use code <strong>LUMEN10</strong> for 10% off</span>
+      <div class="announcement-links">
+        <a href="#faq"><i class="fa-regular fa-circle-question"></i> Help</a>
+        <a href="#newsletter"><i class="fa-regular fa-envelope"></i> Newsletter</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="header">
+    <div class="container header-container">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <a href="#" class="brand-logo">
+        <span class="logo-mark">◈</span>
+        <span class="logo-text">LUMEN <em>&</em> CO.</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#shop" class="nav-link">Shop Catalog</a>
+        <a href="#features" class="nav-link">Why Lumen</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Live Search Input -->
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off">
+          <button id="clearSearchBtn" class="clear-search-btn" title="Clear search"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <!-- Wishlist Button -->
+        <button class="action-btn" id="wishlistBtn" title="View Wishlist" aria-label="Wishlist">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+
+        <!-- Cart Button -->
+        <button class="action-btn cart-btn" id="cartBtn" title="View Cart" aria-label="Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text-content">
+          <span class="hero-tag"><i class="fa-solid fa-sparkles"></i> 2026 Curated Collection</span>
+          <h1 class="hero-title">Timeless Objects for the <em>Modern Mind</em>.</h1>
+          <p class="hero-subtitle">
+            Minimalist tech accessories, artisanal home goods, and everyday carry essentials crafted with intentional craftsmanship and natural materials.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#shop" class="btn btn-primary"><i class="fa-solid fa-arrow-down"></i> Explore Products</a>
+            <a href="#features" class="btn btn-outline">Our Philosophy</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>4.9/5</strong>
+              <span>Customer Rating</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>30-Day</strong>
+              <span>Risk-Free Trial</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Plastic Free Pack</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="hero-image-card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80" alt="Lumen Studio Headphones" class="hero-main-img">
+            <div class="hero-floating-badge top-left">
+              <span class="badge-icon"><i class="fa-solid fa-star"></i></span>
+              <div>
+                <strong>Bestseller</strong>
+                <small>Aura ANC Studio</small>
+              </div>
+            </div>
+            <div class="hero-floating-badge bottom-right">
+              <span class="price-tag">$189.00</span>
+              <button class="badge-quick-add" onclick="quickAddHeroProduct(1)">+ Quick Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Propositions / Perks -->
+    <section class="perks-section" id="features">
+      <div class="container perks-grid">
+        <div class="perk-card">
+          <div class="perk-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <div class="perk-info">
+            <h3>Fast Global Dispatch</h3>
+            <p>Dispatched within 24 hours with tracked courier delivery.</p>
+          </div>
+        </div>
+        <div class="perk-card">
+          <div class="perk-icon"><i class="fa-solid fa-rotate-left"></i></div>
+          <div class="perk-info">
+            <h3>30-Day Easy Returns</h3>
+            <p>Hassle-free returns & instant exchange policy worldwide.</p>
+          </div>
+        </div>
+        <div class="perk-card">
+          <div class="perk-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="perk-info">
+            <h3>2-Year Full Warranty</h3>
+            <p>Crafted to endure with premium architectural grade materials.</p>
+          </div>
+        </div>
+        <div class="perk-card">
+          <div class="perk-icon"><i class="fa-solid fa-leaf"></i></div>
+          <div class="perk-info">
+            <h3>Carbon-Neutral Ship</h3>
+            <p>100% biodegradable and recyclable packaging solutions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section" id="shop">
+      <div class="container">
+        <!-- Section Title -->
+        <div class="section-header">
+          <div>
+            <span class="section-subtitle">Curated Catalog</span>
+            <h2 class="section-title">Explore Our Essentials</h2>
+          </div>
+          <div class="catalog-view-toggle">
+            <span class="products-count-badge" id="productCountDisplay">Showing 8 products</span>
+          </div>
+        </div>
+
+        <!-- Filter and Sort Bar -->
+        <div class="filter-bar">
+          <!-- Category Pills -->
+          <div class="category-pills" id="categoryPills">
+            <button class="category-btn active" data-category="all">All Items</button>
+            <button class="category-btn" data-category="tech">Tech & Audio</button>
+            <button class="category-btn" data-category="home">Home & Living</button>
+            <button class="category-btn" data-category="lifestyle">Lifestyle & Carry</button>
+            <button class="category-btn" data-category="apparel">Apparel</button>
+          </div>
+
+          <!-- Secondary Filters (Price Range & Sort) -->
+          <div class="secondary-filters">
+            <!-- Price Filter Dropdown / Slider -->
+            <div class="filter-control">
+              <label for="priceSlider">Max Price: <strong id="priceDisplay">$350</strong></label>
+              <input type="range" id="priceSlider" min="20" max="350" step="5" value="350">
+            </div>
+
+            <!-- Sort By Select -->
+            <div class="filter-control">
+              <label for="sortSelect">Sort By:</label>
+              <select id="sortSelect" class="custom-select">
+                <option value="featured">Featured First</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="rating">Highest Rated</option>
+                <option value="name">Alphabetical (A-Z)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Filter Tags Display -->
+        <div class="active-filters" id="activeFiltersContainer" style="display: none;">
+          <span class="active-filter-label">Filtered by:</span>
+          <div class="filter-tags" id="filterTagsList"></div>
+          <button class="clear-all-filters-btn" id="resetAllFiltersBtn">Reset Filters</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="products-grid" id="productsGrid">
+          <!-- Dynamically populated via app.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyProductsState" style="display: none;">
+          <div class="empty-icon"><i class="fa-solid fa-box-open"></i></div>
+          <h3>No products match your criteria</h3>
+          <p>Try resetting the search query or adjusting your price and category filters.</p>
+          <button class="btn btn-primary" onclick="resetFilters()">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials / Social Proof -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">What Our Collectors Say</span>
+          <h2 class="section-title">Refined Quality, Loved Worldwide</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"The Aura ANC headphones combine extraordinary acoustic clarity with Scandinavian minimalist design. Truly the best audio purchase I've made in years."</p>
+            <div class="reviewer">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="Elena Rostova" class="reviewer-img">
+              <div>
+                <strong>Elena Rostova</strong>
+                <small>Architect, Stockholm</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"The ceramic coffee dripper and leather weekender are perfection. Build quality is top-notch, shipping was lightning fast, and unboxing felt like a luxury experience."</p>
+            <div class="reviewer">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80" alt="Marcus Thorne" class="reviewer-img">
+              <div>
+                <strong>Marcus Thorne</strong>
+                <small>Industrial Designer, London</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="quote">"Every detail from customer support to packaging is thoughtful and sustainable. Lumen & Co. has become my go-to for thoughtful home and desk essentials."</p>
+            <div class="reviewer">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&auto=format&fit=crop&q=80" alt="Sophia Chen" class="reviewer-img">
+              <div>
+                <strong>Sophia Chen</strong>
+                <small>Creative Director, San Francisco</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section" id="newsletter">
+      <div class="container newsletter-container">
+        <div class="newsletter-content">
+          <span class="newsletter-tag">Join The Circle</span>
+          <h2>Unlock 10% Off Your First Order</h2>
+          <p>Subscribe for exclusive early-access product drops, design editorials, and seasonal curation.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="newsletter-input-wrap">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" id="newsletterEmail" placeholder="Enter your email address..." required>
+            </div>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <small class="newsletter-disclaimer">No spam, ever. Unsubscribe with one click anytime.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="faq">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <a href="#" class="brand-logo footer-logo">
+          <span class="logo-mark">◈</span>
+          <span class="logo-text">LUMEN <em>&</em> CO.</span>
+        </a>
+        <p>Creating thoughtfully crafted everyday objects that balance form, tactile materials, and modern utility.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#shop" onclick="filterByCategory('tech')">Audio & Tech</a></li>
+          <li><a href="#shop" onclick="filterByCategory('home')">Home & Ceramics</a></li>
+          <li><a href="#shop" onclick="filterByCategory('lifestyle')">Leather & Carry</a></li>
+          <li><a href="#shop" onclick="filterByCategory('apparel')">Merino Apparel</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="javascript:void(0)" onclick="showToast('Orders are dispatched globally in 24h!')">Shipping Information</a></li>
+          <li><a href="javascript:void(0)" onclick="showToast('30-Day risk-free returns on all items.')">Returns & Exchanges</a></li>
+          <li><a href="javascript:void(0)" onclick="showToast('Need help? Email support@lumenco.store')">Contact Concierge</a></li>
+          <li><a href="javascript:void(0)" onclick="openOrderLookupModal()">Track My Order</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Payment & Trust</h4>
+        <p class="trust-note">Encrypted SSL checkout with 100% secure payment gateways.</p>
+        <div class="payment-badges">
+          <span><i class="fa-brands fa-cc-visa"></i> Visa</span>
+          <span><i class="fa-brands fa-cc-mastercard"></i> MC</span>
+          <span><i class="fa-brands fa-cc-apple-pay"></i> Apple</span>
+          <span><i class="fa-brands fa-cc-paypal"></i> PayPal</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p>© 2026 LUMEN & CO. All rights reserved. Crafted for modern aesthetics.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODALS & DRAWERS ================= -->
+
+  <!-- Backdrop Overlay -->
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-title">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <h3>Your Shopping Bag (<span id="cartDrawerCount">0</span>)</h3>
+      </div>
+      <button class="close-drawer-btn" id="closeCartBtn" aria-label="Close Cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <!-- Free Shipping Progress Bar -->
+    <div class="shipping-progress-container">
+      <div class="shipping-progress-text" id="shippingProgressText">
+        Add <strong>$80.00</strong> more to unlock <strong>Free Shipping</strong>!
+      </div>
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" id="shippingProgressBar" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items Container -->
+    <div class="drawer-body" id="cartItemsList">
+      <!-- Cart items rendered here via JS -->
+    </div>
+
+    <!-- Cart Footer & Checkout Summary -->
+    <div class="drawer-footer" id="cartFooter">
+      <!-- Coupon Code Section -->
+      <div class="coupon-section">
+        <div class="coupon-input-wrap">
+          <input type="text" id="couponInput" placeholder="Promo code (e.g. LUMEN10)">
+          <button class="apply-coupon-btn" id="applyCouponBtn">Apply</button>
+        </div>
+        <div class="coupon-applied-tag" id="couponTag" style="display: none;">
+          <span><i class="fa-solid fa-tag"></i> <span id="couponName">LUMEN10</span> applied (-<span id="couponDiscountPercent">10%</span>)</span>
+          <button id="removeCouponBtn" title="Remove promo">&times;</button>
+        </div>
+      </div>
+
+      <!-- Financial Calculation -->
+      <div class="cart-summary-breakdown">
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">$0.00</span>
+        </div>
+        <div class="summary-line discount-line" id="discountLine" style="display: none;">
+          <span>Promo Discount</span>
+          <span id="cartDiscount">-$0.00</span>
+        </div>
+        <div class="summary-line">
+          <span>Shipping</span>
+          <span id="cartShipping">Calculated next</span>
+        </div>
+        <div class="summary-line total-line">
+          <span>Estimated Total</span>
+          <strong id="cartGrandTotal">$0.00</strong>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="drawer-actions">
+        <button class="btn btn-primary btn-block checkout-trigger-btn" id="openCheckoutBtn">
+          Proceed to Checkout <i class="fa-solid fa-arrow-right"></i>
+        </button>
+        <button class="btn btn-ghost btn-sm clear-cart-btn" id="clearCartBtn">
+          <i class="fa-regular fa-trash-can"></i> Clear Bag
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Wishlist Slide-Over Drawer -->
+  <aside class="cart-drawer wishlist-drawer" id="wishlistDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-title">
+        <i class="fa-regular fa-heart"></i>
+        <h3>Your Saved Wishlist (<span id="wishlistDrawerCount">0</span>)</h3>
+      </div>
+      <button class="close-drawer-btn" id="closeWishlistBtn" aria-label="Close Wishlist"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="drawer-body" id="wishlistItemsList">
+      <!-- Wishlist items rendered here via JS -->
+    </div>
+  </aside>
+
+  <!-- Product Quick View Modal -->
+  <div class="modal quick-view-modal" id="quickViewModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" id="closeQuickViewBtn" aria-label="Close Details"><i class="fa-solid fa-xmark"></i></button>
+      <div class="quick-view-body" id="quickViewContent">
+        <!-- Injected dynamically via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive 3-Step Checkout Modal -->
+  <div class="modal checkout-modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-dialog checkout-dialog">
+      <button class="modal-close-btn" id="closeCheckoutBtn" aria-label="Close Checkout"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="checkout-header">
+        <h2>Secure Checkout</h2>
+        <div class="checkout-steps">
+          <div class="step-badge active" id="step1Indicator">1. Shipping</div>
+          <div class="step-line"></div>
+          <div class="step-badge" id="step2Indicator">2. Payment</div>
+          <div class="step-line"></div>
+          <div class="step-badge" id="step3Indicator">3. Confirm</div>
+        </div>
+      </div>
+
+      <div class="checkout-content-grid">
+        <!-- Step Form Area -->
+        <div class="checkout-form-area">
+          
+          <!-- STEP 1: Shipping Form -->
+          <form id="shippingForm" class="checkout-step-form" onsubmit="return false;">
+            <h3>Shipping Details</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="shipFirstName">First Name *</label>
+                <input type="text" id="shipFirstName" required placeholder="Jane" value="Jane">
+              </div>
+              <div class="form-group">
+                <label for="shipLastName">Last Name *</label>
+                <input type="text" id="shipLastName" required placeholder="Doe" value="Doe">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="shipEmail">Email Address (for order tracking) *</label>
+              <input type="email" id="shipEmail" required placeholder="jane.doe@example.com" value="jane.doe@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="shipAddress">Street Address *</label>
+              <input type="text" id="shipAddress" required placeholder="742 Evergreen Terrace" value="742 Evergreen Terrace">
+            </div>
+
+            <div class="form-row three-col">
+              <div class="form-group">
+                <label for="shipCity">City *</label>
+                <input type="text" id="shipCity" required placeholder="New York" value="New York">
+              </div>
+              <div class="form-group">
+                <label for="shipPostal">Zip / Postal *</label>
+                <input type="text" id="shipPostal" required placeholder="10001" value="10001">
+              </div>
+              <div class="form-group">
+                <label for="shipCountry">Country *</label>
+                <select id="shipCountry" class="custom-select">
+                  <option value="US">United States</option>
+                  <option value="CA">Canada</option>
+                  <option value="UK">United Kingdom</option>
+                  <option value="DE">Germany</option>
+                  <option value="AU">Australia</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="shipping-method-picker">
+              <h4>Select Shipping Method</h4>
+              <label class="shipping-option">
+                <input type="radio" name="shippingMethod" value="standard" checked>
+                <div class="option-content">
+                  <div class="option-title">Standard Tracked Delivery (3-5 Days)</div>
+                  <small>Eco-friendly carbon neutral parcel</small>
+                </div>
+                <span class="option-price" id="standardShipCost">$0.00</span>
+              </label>
+              <label class="shipping-option">
+                <input type="radio" name="shippingMethod" value="express">
+                <div class="option-content">
+                  <div class="option-title">Express Priority Courier (1-2 Days)</div>
+                  <small>Signature on delivery & priority dispatch</small>
+                </div>
+                <span class="option-price">$12.00</span>
+              </label>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-block" onclick="goToCheckoutStep(2)">
+              Continue to Payment <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+
+          <!-- STEP 2: Payment Form -->
+          <form id="paymentForm" class="checkout-step-form" style="display: none;" onsubmit="return false;">
+            <h3>Payment Method</h3>
+            
+            <div class="payment-tabs">
+              <button type="button" class="payment-tab active" data-tab="card"><i class="fa-regular fa-credit-card"></i> Credit Card</button>
+              <button type="button" class="payment-tab" data-tab="express-pay"><i class="fa-brands fa-apple-pay"></i> Express Pay</button>
+              <button type="button" class="payment-tab" data-tab="cod"><i class="fa-solid fa-hand-holding-dollar"></i> Cash on Delivery</button>
+            </div>
+
+            <!-- Card Tab Content -->
+            <div class="payment-tab-content" id="cardPaymentContent">
+              <div class="form-group">
+                <label for="cardName">Cardholder Name *</label>
+                <input type="text" id="cardName" placeholder="Jane Doe" value="Jane Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="cardNumber">Card Number *</label>
+                <div class="input-with-icon">
+                  <input type="text" id="cardNumber" placeholder="4242 •••• •••• 4242" value="4242 8841 9023 5519" maxlength="19" required>
+                  <i class="fa-solid fa-lock input-badge"></i>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cardExp">Expiry Date (MM/YY) *</label>
+                  <input type="text" id="cardExp" placeholder="12/28" value="12/28" maxlength="5" required>
+                </div>
+                <div class="form-group">
+                  <label for="cardCvv">CVV / CVC *</label>
+                  <input type="password" id="cardCvv" placeholder="123" value="888" maxlength="4" required>
+                </div>
+              </div>
+            </div>
+
+            <!-- Express Pay Content -->
+            <div class="payment-tab-content" id="expressPaymentContent" style="display: none;">
+              <div class="express-pay-box">
+                <p>One-touch instantaneous authorization:</p>
+                <button type="button" class="btn btn-dark-apple" onclick="simulateExpressPayment('Apple Pay')">
+                  <i class="fa-brands fa-apple"></i> Pay with Apple Pay
+                </button>
+                <button type="button" class="btn btn-paypal" onclick="simulateExpressPayment('PayPal')">
+                  <i class="fa-brands fa-paypal"></i> Pay with PayPal
+                </button>
+              </div>
+            </div>
+
+            <!-- COD Content -->
+            <div class="payment-tab-content" id="codPaymentContent" style="display: none;">
+              <div class="cod-box">
+                <i class="fa-solid fa-truck-ramp-box"></i>
+                <p>Pay with cash or card terminal when your courier delivers the parcel at your doorstep.</p>
+              </div>
+            </div>
+
+            <div class="form-nav-buttons">
+              <button type="button" class="btn btn-outline" onclick="goToCheckoutStep(1)"><i class="fa-solid fa-arrow-left"></i> Back to Shipping</button>
+              <button type="button" class="btn btn-primary" id="submitOrderBtn" onclick="processOrderPayment()">
+                <i class="fa-solid fa-lock"></i> Authorize & Place Order (<span id="btnPayAmount">$0.00</span>)
+              </button>
+            </div>
+          </form>
+
+          <!-- STEP 3: Order Success Screen -->
+          <div id="orderSuccessContent" class="checkout-step-form" style="display: none;">
+            <div class="success-banner">
+              <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+              <h3>Order Confirmed!</h3>
+              <p>Thank you, <strong id="successCustomerName">Jane</strong>. Your package is being carefully prepared.</p>
+            </div>
+
+            <div class="order-receipt-card" id="orderReceipt">
+              <div class="receipt-row">
+                <span>Order Reference:</span>
+                <strong id="successOrderId">LMN-892410</strong>
+              </div>
+              <div class="receipt-row">
+                <span>Confirmation Sent To:</span>
+                <span id="successEmail">jane.doe@example.com</span>
+              </div>
+              <div class="receipt-row">
+                <span>Shipping Address:</span>
+                <span id="successAddress">742 Evergreen Terrace, New York</span>
+              </div>
+              <div class="receipt-row">
+                <span>Estimated Arrival:</span>
+                <strong id="successEstDelivery">3 business days</strong>
+              </div>
+              <div class="receipt-divider"></div>
+              <div class="receipt-row">
+                <span>Total Charged:</span>
+                <strong class="receipt-total" id="successAmount">$0.00</strong>
+              </div>
+            </div>
+
+            <div class="success-actions">
+              <button class="btn btn-outline" onclick="window.print()"><i class="fa-solid fa-print"></i> Print Receipt</button>
+              <button class="btn btn-primary" onclick="closeAllModals()"><i class="fa-solid fa-bag-shopping"></i> Continue Browsing</button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Checkout Side Order Summary -->
+        <div class="checkout-order-summary">
+          <h4>Order Summary</h4>
+          <div class="summary-items-list" id="checkoutItemsList">
+            <!-- Dynamic Mini Items List -->
+          </div>
+          <div class="summary-totals">
+            <div class="summary-line">
+              <span>Items Subtotal</span>
+              <span id="checkoutSubtotal">$0.00</span>
+            </div>
+            <div class="summary-line discount-line" id="checkoutDiscountLine" style="display: none;">
+              <span>Promo Discount</span>
+              <span id="checkoutDiscount">-$0.00</span>
+            </div>
+            <div class="summary-line">
+              <span>Shipping Fee</span>
+              <span id="checkoutShipping">$0.00</span>
+            </div>
+            <div class="summary-line total-line">
+              <span>Grand Total</span>
+              <strong id="checkoutGrandTotal">$0.00</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Tracking Modal -->
+  <div class="modal" id="trackOrderModal" aria-hidden="true">
+    <div class="modal-dialog" style="max-width: 500px;">
+      <button class="modal-close-btn" onclick="closeAllModals()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="track-modal-content">
+        <h3><i class="fa-solid fa-location-dot"></i> Track Your Order</h3>
+        <p>Enter your order reference code (e.g. <code>LMN-XXXXXX</code>) to view live courier status.</p>
+        <div class="search-box" style="margin: 1.5rem 0; width: 100%;">
+          <input type="text" id="trackOrderIdInput" placeholder="Enter Order ID...">
+          <button class="btn btn-primary" style="padding: 0.75rem 1.25rem;" onclick="performOrderTracking()">Track</button>
+        </div>
+        <div id="trackingResult" style="display: none;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
